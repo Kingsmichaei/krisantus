@@ -1,0 +1,35 @@
+{
+  "name": "KRISANTUS SPECIAL",
+  "short_name": "KRISANTUS SPECIAL",
+  "description": "KRISANTUS SPECIAL is a creative, printing, and customization company that specializes in providing unique and personalized products and services to its customers. We offer a wide range of creative solutions, including custom printing, design services, and personalized gifts, catering to individuals and businesses alike.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "productivity"
+  ],
+  "lang": "en",
+  "dir": "ltr"
+}
